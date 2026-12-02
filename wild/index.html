@@ -31,6 +31,7 @@
   #hud .lives { background: var(--milk); border-radius: 2rem; padding: .3rem .7rem; font: 400 .95rem/1 var(--display); box-shadow: 3px 3px 0 rgba(23,18,58,.22); white-space: nowrap; }
   #hud #lvl { background: var(--ink); color: var(--lemon); border-radius: 2rem; padding: .35rem .8rem; font: 400 .9rem/1 var(--display); white-space: nowrap; }
   #setupGo { z-index: 3; }
+  html:not(.cam) #bCal { display: none; }
 </style>
 </head>
 <body class="pre">
@@ -39,10 +40,11 @@
 
 <header id="hud">
   <span id="lvl">level 1</span>
-  <span class="lives" id="lives" aria-label="Puffs left">♥♥♥</span>
+  <span class="lives" id="lives" aria-label="Puffs left">♥♥♥♥♥</span>
   <div id="bar" role="progressbar" aria-label="Level progress" aria-valuemin="0" aria-valuemax="100"><div id="barFill"></div><div id="barHead"></div></div>
   <div id="chip" role="status"><i></i><span>Hold to breathe in</span></div>
   <div class="btns">
+    <button id="bCal" title="Calibrate to your breath again">Recalibrate</button>
     <button id="bSound" aria-pressed="true">Sound on</button>
     <button id="bQuit">Quit</button>
   </div>
@@ -62,7 +64,7 @@
   <div class="levels">
     <h3>pick a level</h3>
     <div class="row" id="lvRow"></div>
-    <p>Three puffs per try. Hit a wall, lose a puff. Clear a level to unlock the next.</p>
+    <p>Five puffs per try. Hit a wall, lose a puff. Clear a level to unlock the next.</p>
   </div>
   <aside class="safety">
     <h2>This one is not relaxing. Play it with care.</h2>
